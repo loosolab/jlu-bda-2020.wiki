@@ -53,7 +53,7 @@ The final three arguments are always provided when `generate_data.py` calls this
 
 ### How it works
 
-[[/images/atac_chip_linking|Linking ChIP-seq and ATAC/DNAse-seq. data]]
+![**Fig. 1**: Linking ChIP-seq and ATAC/DNAse-seq. data](https://user-images.githubusercontent.com/26332337/114277880-698d3600-9a2d-11eb-8b7d-8845e1b8a67b.jpg)
 
 The linkage between ChIP-seq and ATAC/DNAse-seq experiments is done in three steps. From the user-requested biosources (top), only the biosources for which ATAC/DNAse-seq data exists are retained (middle). These biosources are used to find ChIP-seq experiments and finally, the remaining biosources are used to link ChIP and ATAC/DNAse experiments together (bottom). Each column of cells in Fig. 1 represents one biosource.
 

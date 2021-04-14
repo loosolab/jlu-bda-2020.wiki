@@ -1,0 +1,12 @@
+# Sorting Files
+
+## Background
+The files used by the pipeline are stored in a folderstructure that represents the association of the files regarding the *Biosource* *Genome* and *Epigenetic mark* of a file.
+
+![**Fig. 1**: Folderstructure](https://user-images.githubusercontent.com/30217573/114704471-2a553280-9d16-11eb-90b2-2fd740119b3d.png)
+
+This allows the user to have an overview of the files already downloaded. The location of the datafolder can be given to *TF Analyzer* in case the Files should be stored separately from the rest of the program (eg. NAS).
+
+### How it works
+
+The script `sort_files.sh` is responsible for moving the files into their appropriate location after they have been validated, converted and if needed merged.

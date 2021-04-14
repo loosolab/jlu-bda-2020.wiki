@@ -5,6 +5,7 @@ This wiki provides information about the internal structure of the tool as well 
 This page will give a rough overview of the tool, for specific sections more information is provided in the wikipages that will be linked.
 
    * [TF Analyzer](#tf-analyzer)
+      * Quicklinks
          * [Interpreting the Data](#interpreting-the-data)
          * [Having Issues?](#having-issues)
       * [How to use the tool](#how-to-use-the-tool)

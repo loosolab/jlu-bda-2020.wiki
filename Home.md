@@ -4,15 +4,15 @@ This wiki provides information about the internal structure of the tool as well 
 
 This page will give a rough overview of the tool, for specific sections more information is provided in the wikipages that will be linked.
 
-* [TF Analyzer](#tf-analyzer)
-        * [Interpreting the Data](#interpreting-the-data)
-        * [Having Issues?](#having-issues)
-    * [How to use the tool](#how-to-use-the-tool)
-        * [Setup and Usage](#setup-and-usage)
-        * [Results](#results)
-    * [Internal Structure](#internal-structure)
-        * [Data preparation](#data-preparation)
-        * [Analysis and Presentation](#analysis-and-presentation)
+   * [TF Analyzer](#tf-analyzer)
+         * [Interpreting the Data](#interpreting-the-data)
+         * [Having Issues?](#having-issues)
+      * [How to use the tool](#how-to-use-the-tool)
+         * [Setup and Usage](#setup-and-usage)
+         * [Results](#results)
+      * [Internal Structure](#internal-structure)
+         * [Data preparation](#data-preparation)
+         * [Analysis and Presentation](#analysis-and-presentation)
 ### Interpreting the Data
 If you want to know how to interpret the data please look at [[Data Interpretation|Data Interpretation]]
 

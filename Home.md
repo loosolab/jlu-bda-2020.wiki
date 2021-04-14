@@ -4,7 +4,6 @@ This wiki provides information about the internal structure of the tool as well 
 
 This page will give a rough overview of the tool, for specific sections more information is provided in the wikipages that will be linked.
 
-[[Link Text|WikiPage]]
 ### Interpreting the Data
 If you want to know how to interpret the data please look at [[Data Interpretation|Data Interpretation]]
 

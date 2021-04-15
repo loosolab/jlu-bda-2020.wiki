@@ -6,8 +6,8 @@
 - flask_cors
 - pandas
 - os
-- angular
-- node.js
+- [Angular](https://angular.io/)
+- [Node.js](https://nodejs.org/en/)
 
 ### Overview
 

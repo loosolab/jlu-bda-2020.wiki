@@ -9,6 +9,7 @@ The package *merge_reads.py* first finds all forward and reverse reads files amo
 
 
 The complete workflow of the package is depicted in graphic 1.
+
 ![**Fig. 1**: Merging Workflow](https://user-images.githubusercontent.com/30217573/114688693-79926780-9d04-11eb-92f6-e8bfdc36cf7e.png)
 
 **Graphic 1**: Flowchart detailing the workflow of package merge_reads.py

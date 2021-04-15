@@ -3,7 +3,7 @@
 The normalization process used in this tool employs two different consecutive scaling methods. First all signal values are log-scaled and then saved for each file with the additional file ending ‘.ln’. The log scaled files are generated only once per file and then re-used in later runs of the pipeline so that this step can be skipped. The log-scaling is used to better deal with outliers among the signal values, since it considerably shortens the distance between the single value points, and outliers are automatically drawn closer to the central mass of points without without distorting the overall distance ratio between the single points. The logarithm used for scaling is the *natural
 logarithm* to the base of *e*.
 
-After this an additional step of min-max-scaling all values of the files involved in each analysis run follows. This step is done once per run and cannot be skipped. Min-max-scaling finds the largest and the smallest global signal values for each individual run and then re-scales the log-scaled signal values of all files on the basis of those min and max values to a range between 0 and 1. 
+After this an additional step of min-max-scaling all values of the files involved in each analysis run follows. This step is done once per run and cannot be skipped. Min-max-scaling finds the largest and the smallest global signal values for each individual run and then re-scales the log-scaled signal values of all files on the basis of those min and max values to a range between 0 and 1.
 
 The formula used is as follows: $newvalue = (value – minvalue) / (maxvalue – minvalue).$
 
@@ -13,12 +13,16 @@ respectively.
 **Figure 1** and **Figure 2** show the signal values of a chip-seq file of chromosome one for the TF arntl and the biosource lovo for hg19 pre normalization and after normalization. As previously described it can be seen that the distance between the core points and the outliers has been reduced a good deal after normalization
 
 ![**Fig. 1**: Plots before Normalization](https://user-images.githubusercontent.com/30217573/114690921-b2cbd700-9d06-11eb-924c-36ca174aa4d5.png)
+**Fig. 1**: Plots before Normalization
 
 ![**Fig. 2**: Plots after Normalization](https://user-images.githubusercontent.com/30217573/114691094-d858e080-9d06-11eb-97f8-51e13446de68.png)
-
+**Fig. 2**: Plots after Normalization
 ### Workflow
 
-![**Fig. 3:** Normalization workflow](https://user-images.githubusercontent.com/30217573/114691547-51f0ce80-9d07-11eb-8bf1-dad233e10432.png)
+Graphic 1 shows the workflow process of the python package in a more detailed way. For further information plase check the code of the package and its annotations.
+
+![**Fig. 3**: Normalization workflow](https://user-images.githubusercontent.com/30217573/114691547-51f0ce80-9d07-11eb-8bf1-dad233e10432.png)
+**Graphic 1**: Workflow process of normalize_signal_values.py
 
 ### Dependencies
 

@@ -18,7 +18,7 @@ The Files downloaded from the Deepblue Epigenomic Data Server often do not have 
 
 *convert_files* requires multiple arguments in the correct order to function properly:
 
-| Argument   | Value                                          |
+| Argument   | Usage                                          |
 | ---------- | ---------------------------------------------- |
 | filetype   | filtype the files are converted to             |
 | filepath   | path to the files that should be validated     |

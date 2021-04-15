@@ -9,4 +9,6 @@ This allows the user to have an overview of the files already downloaded. The lo
 
 ### How it works
 
-The script `sort_files.sh` is responsible for moving the files into their appropriate location after they have been validated, converted and if needed merged.
+The script `sort_files.sh` is responsible for moving the files into their appropriate location after they have been validated, converted and if needed merged. It works by reading every line in *./data/temp/linking_table.csv* and moving the file to the right location depending on genome, biosource, techinque, etc ... .
+
+In doing that it skips files that do not exist (which can happen when merging reads), and ensures every file is only added once to *./data/linking_table.csv*

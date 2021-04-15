@@ -6,8 +6,8 @@
 - flask_cors
 - pandas
 - os
-- [Angular](https://angular.io/)
-- [Node.js](https://nodejs.org/en/)
+- [Angular CLI](https://angular.io/) v.11.2.5
+- [Node.js](https://nodejs.org/en/) v.12.18.4
 
 ### Overview
 

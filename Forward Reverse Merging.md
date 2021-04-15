@@ -1,14 +1,17 @@
 ## Merge forward/reverse reads
 
-Some experiments uploaded to the DeepBlue database contain paired forward and reverse reads files ([Forward and reverse reads in paired-end sequencing](https://www.cureffi.org/2012/12/19/forward-and-reverse-reads-in-paired-end-sequencing/)) . 
+Some experiments uploaded to the DeepBlue database contain paired forward and reverse reads files ([Forward and reverse reads in paired-end sequencing](https://www.cureffi.org/2012/12/19/forward-and-reverse-reads-in-paired-end-sequencing/)) .
 
 Due to the employed sequencing technique, especially among the smaller number of provided ATAC-seq experiments. In order to continue working with these, the complementary forward/reverse files need to be merged to obtain the complete signal
 values for each section of DNA in one file.
 
 The package *merge_reads.py* first finds all forward and reverse reads files among the files that have been downloaded with the current run of the pipeline, then sorts them into the correct pairs that need to be merged. Since the employed tool only merges bigWig type files, all bedGraph files are first converted to bigWig, then merged and all bigWig files are merged directly. The output format of the files created when using bigWigMerge have bedGraph format and so the merged files are therefore converted to bigWig again, if necessary. Finally, all files pre-merging are deleted to save disk space and only the files needed for further analysis during the following steps of the pipeline are kept.
 
+
+The complete workflow of the package is depicted in graphic 1.
 ![**Fig. 1**: Merging Workflow](https://user-images.githubusercontent.com/30217573/114688693-79926780-9d04-11eb-92f6-e8bfdc36cf7e.png)
 
+**Graphic 1**: Flowchart detailing the workflow of package merge_reads.py
 ### Dependencies
 
 - [os](https://docs.python.org/3/library/os.html)
@@ -77,5 +80,3 @@ The method *merge_all()* already deals with this problem, but if you are using t
 ```python
 merge_reads.sort_file(‘data/bcel/atac-seq/merged_file.bedGraph’)
 ```
-
-

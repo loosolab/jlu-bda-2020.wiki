@@ -13,15 +13,18 @@ respectively.
 **Figure 1** and **Figure 2** show the signal values of a chip-seq file of chromosome one for the TF arntl and the biosource lovo for hg19 pre normalization and after normalization. As previously described it can be seen that the distance between the core points and the outliers has been reduced a good deal after normalization
 
 ![**Fig. 1**: Plots before Normalization](https://user-images.githubusercontent.com/30217573/114690921-b2cbd700-9d06-11eb-924c-36ca174aa4d5.png)
+
 **Fig. 1**: Plots before Normalization
 
 ![**Fig. 2**: Plots after Normalization](https://user-images.githubusercontent.com/30217573/114691094-d858e080-9d06-11eb-97f8-51e13446de68.png)
+
 **Fig. 2**: Plots after Normalization
 ### Workflow
 
 Graphic 1 shows the workflow process of the python package in a more detailed way. For further information plase check the code of the package and its annotations.
 
 ![**Fig. 3**: Normalization workflow](https://user-images.githubusercontent.com/30217573/114691547-51f0ce80-9d07-11eb-8bf1-dad233e10432.png)
+
 **Graphic 1**: Workflow process of normalize_signal_values.py
 
 ### Dependencies

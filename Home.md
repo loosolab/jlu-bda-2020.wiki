@@ -14,7 +14,7 @@ This page will give a rough overview of the tool, for specific sections more inf
     * [Data preparation](#data-preparation)
     * [Analysis and Presentation](#analysis-and-presentation)
 ### Interpreting the Data
-If you want to know how to interpret the data please look at [[Data Interpretation|Data Interpretation]]
+If you want to know how to interpret the data please look at
 
 ### Having Issues?
 If you are having issues it is best to look at [[Problems and Solutions|Problems and Solutions]]

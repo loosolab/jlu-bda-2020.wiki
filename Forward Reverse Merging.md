@@ -8,7 +8,7 @@ values for each section of DNA in one file.
 The package *merge_reads.py* first finds all forward and reverse reads files among the files that have been downloaded with the current run of the pipeline, then sorts them into the correct pairs that need to be merged. Since the employed tool only merges bigWig type files, all bedGraph files are first converted to bigWig, then merged and all bigWig files are merged directly. The output format of the files created when using bigWigMerge have bedGraph format and so the merged files are therefore converted to bigWig again, if necessary. Finally, all files pre-merging are deleted to save disk space and only the files needed for further analysis during the following steps of the pipeline are kept.
 
 
-The complete workflow of the package is depicted in graphic 1.
+The complete workflow of the package is depicted in **graphic 1**.
 
 ![**Fig. 1**: Merging Workflow](https://user-images.githubusercontent.com/30217573/114688693-79926780-9d04-11eb-92f6-e8bfdc36cf7e.png)
 

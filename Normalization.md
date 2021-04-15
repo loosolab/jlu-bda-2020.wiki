@@ -21,7 +21,7 @@ respectively.
 **Fig. 2**: Plots after Normalization
 ### Workflow
 
-Graphic 1 shows the workflow process of the python package in a more detailed way. For further information plase check the code of the package and its annotations.
+**Graphic 1** shows the workflow process of the python package in a more detailed way. For further information plase check the code of the package and its annotations.
 
 ![**Fig. 3**: Normalization workflow](https://user-images.githubusercontent.com/30217573/114691547-51f0ce80-9d07-11eb-8bf1-dad233e10432.png)
 

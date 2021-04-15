@@ -1,6 +1,6 @@
 # File Validation
 
-##  Background
+## Background
 
 The Files downloaded from the Deepblue Epigenomic Data Server often do not have proper filenames and/or the right format. To enable the pipleline to properly use these files they have to be validated and if necessary converted into proper files first. The script `convert_files.sh`is responsible for that step.
 
@@ -15,16 +15,15 @@ The Files downloaded from the Deepblue Epigenomic Data Server often do not have 
 * util-linux
 
 ### Arguments
-[filetype to convert to] [path to files]
-#					  [genome.chrom.size folder path] [name of csv]
 
-*convert_files* requires multible arguments in the correct order to function properly:
+*convert_files* requires multiple arguments in the correct order to function properly:
 
-`filetype` The filetype the files should have to be processed in the pipeline
-`path to files` The path to the files that should be validated(this refers to the download folder where `download_deepblue_data.r` saves the files to)
-`output path` The path where the data is stored. This refers to the /data path that contains the /temp/ and the /chromsizes/ folders.
-`csv name` The name given to the linking table in the run. By default this is *linking_table.csv*.
-
+| Argument   | Value                                          |
+| ---------- | ---------------------------------------------- |
+| filetype   | filtype the files are converted to             |
+| filepath   | path to the files that should be validated     |
+| outputpath | path where the validated files should be saved |
+| csvname    | name of the linkingtable csv to use            |
 
 ### How it works
 

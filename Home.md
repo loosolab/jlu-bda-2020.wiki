@@ -28,7 +28,7 @@ To setup the tool it first has to be downloaded from github. To do this you can 
 Alternatively head over to [releases](https://github.com/loosolab/jlu-bda-2020/releases) to download the newest release.
 
 
-To simplify the setup process a conda environment file is provided that can be used to install all needed dependencies. To learn how to set up conda please refer to their [website](https://docs.conda.io/projects/conda/en/latest/user-guide/install/)
+To simplify the setup process a conda environment file is provided that can be used to install all needed dependencies. To learn how to set up conda please refer to their [website](https://docs.conda.io/projects/conda/en/latest/user-guide/install/).
 
 
 After setting up the environment with:
@@ -90,4 +90,4 @@ Data preparation is handled by *generate_data.py*. This wrapper called the subpa
 Analysis and Presentation of the results is handled by *tf_analyzer.py*. This is also the entrypoint of the tool when used by the user, see [[TF Analyzer|TF Analyzer]]
 
 - [[Analyse|Analyse]] handles analysation of ATAC-seq and CHIP-seq data, regarding transcriptionfactor(TF) activity
-- [[Visualization]] handles displaying the results to the user
+- [[Visualization|Visualization]] handles displaying the results to the user

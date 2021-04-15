@@ -25,27 +25,21 @@ These are installed by default.
 
 ### Arguments
 
-`-g, --genome` One genome, default: hg19
+| Argument                 | Value                                                                                                                                                                    |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `-g, --genome`           | Genome to download, default hg19                                                                                                                                         |
+| `-c, --chromosomes`      | List of chromosomes to include (e.g. chr1, chr10, chrX), default: all                                                                                                    |
+| `-b, --biosources`       | List of biosources to include (e.g. kidney, liver, b cell), default: all                                                                                                 |
+| `-t, --type`             | File type for ChIP experiments (default: "peaks")                                                                                                                        |
+| `-a, --atactype`         | File type for ATAC/DNAse experiments (default: "signal")                                                                                                                 |
+| `-m, --marks`            | List of epigenetic marks (i.e. transcription factors, e.g. ctcf, ar, creb1), default: all                                                                                |
+| `-d, --directory`        | Output directory (default: working directory)                                                                                                                            |
+| `-o, --output`           | Output filename (default: "linking_table.csv")                                                                                                                           |
+| `--append`               | read old CSV if one exists, only append new experiments (default: overwrite)                                                                                             |
+| `--skip_verification`    | don't check if requested chromosomes, biosources, transcription factors exist in the Deepblue database (default: always check, may stall the pipeline for a few seconds) |
+| `--generate_chrom_sizes` | generates tab-separated text file containing chromosome sizes for all chromosomes of the given genome (default: don't generate)                                          |
 
-`-c, --chromosomes` List of chromosomes to include (e.g. chr1, chr10, chrX), default: all
 
-`-b, --biosources` List of biosources to include (e.g. kidney, liver, b cell), default: all
-
-`-t, --type` File type for ChIP experiments (default: "peaks")
-
-`-a, --atactype` File type for ATAC/DNAse experiments (default: "signal")
-
-`-m, --marks` List of epigenetic marks (i.e. transcription factors, e.g. ctcf, ar, creb1), default: all
-
-`-d, --directory` Output directory (default: working directory)
-
-`-o, --output` Output filename (default: "linking_table.csv")
-
-`--append` read old CSV if one exists, only append new experiments (default: overwrite)
-
-`--skip_verification` don't check if requested chromosomes, biosources, transcription factors exist in the Deepblue database (default: always check, may stall the pipeline for a few seconds)
-
-`--generate_chrom_sizes` generates tab-separated text file containing chromosome sizes for all chromosomes of the given genome (default: don't generate)
 
 If no arguments are provided, the script will attempt to create a CSV file containing ChIP-seq experiments of all currently available transcription factors and ATAC/DNAse-seq experiments of all corresponding biosources, multiplied by the number of chromosomes currently available for the hg19 genome.
 
@@ -80,21 +74,18 @@ In the TF Analyzer pipeline, this script is called after *generate_linking_table
 
 ### Arguments
 
-`-i, --input` Input filename (default: "linking_table.csv")
+| Argument                  | Value                                                                                                                      |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
+| `-i, --input`             | Input filename (default: "linking_table.csv")                                                                              |
+| `-o, --output`            | Output directory (default: working directory)                                                                              |
+| `-g, --genome`            | One genome, default: hg19                                                                                                  |
+| `-c, --chromosomes`       | List of chromosomes to include (e.g. chr1, chr10, chrX), default: all                                                      |
+| `-b, --biosources`        | List of biosources to include (e.g. kidney, liver, b cell), default: all                                                   |
+| `-m, --marks`             | List of epigenetic marks (i.e. transcription factors, e.g. ctcf, ar, creb1), default: all                                  |
+| `-l, --check_local_files` | External directory where local files are stored. Files in queue will be copied to the output directory and not downloaded. |
+| `--chunk_size`            | Chunk size (in nucleobases) for ATAC/DNAse files (default: 10000000)                                                       |
 
-`-o, --output` Output directory (default: working directory)
-
-`-g, --genome` One genome, default: hg19
-
-`-c, --chromosomes` List of chromosomes to include (e.g. chr1, chr10, chrX), default: all
-
-`-b, --biosources` List of biosources to include (e.g. kidney, liver, b cell), default: all
-
-`-m, --marks` List of epigenetic marks (i.e. transcription factors, e.g. ctcf, ar, creb1), default: all
-
-`-l, --check_local_files` External directory where local files are stored. Files in queue will be copied to the output directory and not downloaded.
-
-`--chunk_size` Chunk size (in nucleobases) for ATAC/DNAse files (default: 10000000)
+--- 
 
 In a TF Analyzer run, the genome, chromosome, biosource and epigenetic mark arguments should equal the ones used with `generate_linking_table.r` previously. In the event that a previous run terminated because of an error or manual interruption, the user may want to download a smaller (or different) set of data. The arguments are repeated here for this very reason, so that it is always ensured that only data matching arguments from the current run is downloaded.
 

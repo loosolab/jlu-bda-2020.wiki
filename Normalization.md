@@ -79,5 +79,3 @@ nsv.min_max_scale_file(‘data/hg19/bcell/chip-seq/filename.bw’,
 ```
 
 This method needs both the path to the original file and the path to its log-scaled version, plus a min value and a max value for scaling. It overwrites the values in the original file. For scaling files that have bed or bedGraph format, an additional argument for column_sizes= needs to be given same as for the method *log_scale_file()*.
-
-

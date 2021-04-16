@@ -59,9 +59,14 @@ The web application running lets you select the transcription factors from your 
 
 ![ar_20_contour](https://user-images.githubusercontent.com/26332337/114243219-7f96ea00-998c-11eb-9de7-26adf0dc3483.png)
 
+**Fig. 1**: AR Contour plot
+
 3d Contour Plot: Displays the mean ATAC/DNase scores on the x-axis, the ChIP scores on the y-axis and the density of these values on the z-axis.
 
 ![ar_20_Scatter](https://user-images.githubusercontent.com/26332337/114243247-8aea1580-998c-11eb-80a6-bf1589a25f46.png)
+
+**Fig. 2**: AR Scatter plot
+
 
 Density Scatter Plot: Shows the mean ATAC/DNase scores on the x-axis and the ChIP scores on the y-axis. The histograms on both axes are showing the distribution of respective ATAC/ChIP scores. This plot also contains a heatmap, which shows the densities of the values used. (Zooming in may be required to see the details.)
 
@@ -91,3 +96,11 @@ Analysis and Presentation of the results is handled by *tf_analyzer.py*. This is
 
 - [[Analyse|Analyse]] handles analysation of ATAC-seq and CHIP-seq data, regarding transcriptionfactor(TF) activity
 - [[Visualization|Visualization]] handles displaying the results to the user
+
+### Pipline Flow
+
+The internal structure of the pipline is shown in **Figure 3**. Data preparation is represented on the left side and analysis/visualization on the right side.
+
+![Full Workflow](https://user-images.githubusercontent.com/30217573/115005235-2dc3f780-9e97-11eb-8429-85a39204c90e.png)
+
+**Fig. 3**: Full internal flow of the pipeline

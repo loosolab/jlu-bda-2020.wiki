@@ -109,6 +109,6 @@ Analysis and Presentation of the results is handled by *tf_analyzer.py*. This is
 
 The internal structure of the pipeline is shown in **Figure 4**. Data preparation is represented on the left side and analysis/visualization on the right side.
 
-![Full Workflow](https://user-images.githubusercontent.com/30217573/115005235-2dc3f780-9e97-11eb-8429-85a39204c90e.png)
+![Full Workflow](https://user-images.githubusercontent.com/30217573/115026105-9f10a400-9eb1-11eb-957a-f5959943e8a0.png)
 
 **Fig. 4**: Full internal flow of the pipeline

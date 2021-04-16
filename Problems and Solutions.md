@@ -2,7 +2,7 @@
 
 ### Logfiles
 
-Tf Analyzer uses the logging package to save information about errorstates as well as some other miscellaneous information. Logfiles can be found at `/outputpath/logs/timestamp_tfanalyzer.log`. If an error occurs it should contain all the relevant information.
+Tf Analyzer uses the logging package to save information about errorstates as well as some other miscellaneous information. Logfiles can be found at `/outputpath/logs/timestamp_tfanalyzer.log`. If an error occurs it should contain all relevant information.
 
 ### Webconsole and Browser requirements
 
@@ -10,7 +10,7 @@ Tf Analyzer works on most modern browsers. Any browser that supports WebGL and t
 
 
 
-If errors occur during the visualisation step it is best to look at the browser console to find out where the issue originates. How to open it depends on the browser that is used:
+If errors occur during the visualization step it is best to look at the browser console to find out where the issue originates. How to open it depends on the browser that is used:
 
 - On Firefox press `ctrl + shift + j` or go to the menu -> Web Developer -> Browser Console
 - On Chrome and other Chromium based browsers (Edge, Vivaldi, Brave, ...) press `F12` or `ctrl + shift + j` or go to the menu -> More Tools -> Developer Tools
@@ -31,7 +31,7 @@ FileNotFoundError: [Errno 2] No such file or directory: '<output-directory>/data
 
 This usually occurs when the validation and sorting processes were interrupted during a previous run. The download scripts report no new data to be downloaded and the pipeline skips to the generation of dictionaries, but the required files may not have been created yet.
 
-In this case, the `--redo_file_validation` argument can be used to validate the files regardless of how many new files were downloaded.
+In this case, the `--redo_file_validation` argument can be used to validate the files regardless of wether new files have been downloaded or not.
 
 ### "Cannot find module..." when launching the web server
 
@@ -62,11 +62,11 @@ $ python ../bin/tf_analyzer.py --visualize
 to start the server.
 
 ### Ports/address already in use when running web app
-The web application currently listens on ports `4200` and `5000`. Ensure that no other program is using them (e.g. with `netstat` on Linux) before running the TF Analyzer.
+The web application currently listens on ports `4200` and `5000`. Ensure that no other program is using them (e.g. with `netstat` on Linux) before running TF Analyzer.
 
 #### Changing Ports and URL:
 
-Ports for Angular and Flask can be adjusted if it is not possible to free up the used port. However this requires modifying the sourcode, so it is reccommended to free up the port if possible.
+Ports for Angular and Flask can be adjusted if it is not possible to free up the used port. However this requires modifying the sourcecode, so it is recommended to free up the port if possible.
 
 **For Flask:**
 
@@ -111,13 +111,13 @@ If this does not return an error shut down the process and kill the visualizatio
 
 If it works just shut down this process and the visualization_app_api_start.py process:
 ```bash
-netstat -tulpn | grep LISTEN
+$ netstat -tulpn | grep LISTEN
 ```
 Here you have to look at the python process listening at the port used by flask (5000 unless it has been changed by the user). Note the Process ID (PID) of the python process. The PID is the number listend before the proces name, looking something like `PID/python`.
 
 Once you have found the PID you can kill the process using:
 ```bash
-kill PID
+$ kill PID
 ```
 
 After that try running the visualization again:

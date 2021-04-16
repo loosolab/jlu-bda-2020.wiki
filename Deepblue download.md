@@ -2,7 +2,7 @@
 
 ## Background
 
-The [Deepblue Epigenomic Data Server](https://deepblue.mpi-inf.mpg.de/) stores over 50,000 experiments related to epigenomic analysis, including roughly 40,000 ChIP-seq, 242 ATAC-seq and about 3,800 DNAse-seq experiments. The Deepblue API can be accessed with Python and R (via a dedicated package) to facilitate the process of filtering and downloading data directly from the server.
+The [Deepblue Epigenomic Data Server](https://deepblue.mpi-inf.mpg.de/) stores over 50,000 experiments related to epigenomic analysis, including roughly 40,000 ChIP-seq, about 3,800 DNAse-seq and 242 ATAC-seq experiments (as of 16.4.2021). The Deepblue API can be accessed with Python and R (via a dedicated package) to facilitate the process of filtering and downloading data directly from the server.
 
 Our TF Analyzer uses this data to combine ChIP-seq and DNA accessibility experiments for available transcription factors. Genomes, chromosomes, biosources and transcription factors picked by the user are passed on to two R scripts that handle the entire process of accessing and downloading corresponding Deepblue experiments:
 
@@ -47,9 +47,13 @@ The final three arguments are always provided when `generate_data.py` calls this
 
 ![**Fig. 1**: Linking ChIP-seq and ATAC/DNAse-seq. data](https://user-images.githubusercontent.com/26332337/114277880-698d3600-9a2d-11eb-8b7d-8845e1b8a67b.jpg)
 
+**Fig. 1**: Linking ChIP-seq and ATAC/DNAse-seq data
+
 The linkage between ChIP-seq and ATAC/DNAse-seq experiments is done in three steps. From the user-requested biosources (top), only the biosources for which ATAC/DNAse-seq data exists are retained (middle). These biosources are used to find ChIP-seq experiments and finally, the remaining biosources are used to link ChIP and ATAC/DNAse experiments together (bottom). Each column of cells in Fig. 1 represents one biosource.
 
 ![**Fig. 2**: Excerpt of a CSV output file.](https://user-images.githubusercontent.com/26332337/114278349-b3771b80-9a2f-11eb-832b-6b8147a05243.png)
+
+**Fig. 2**: Excerpt of a CSV output file
 
 (the full file can be found  [here](https://github.com/loosolab/jlu-bda-2020/files/6290295/example.csv.txt))
 
@@ -85,7 +89,7 @@ In the TF Analyzer pipeline, this script is called after *generate_linking_table
 
 
 
-In a TF Analyzer run, the genome, chromosome, biosource and epigenetic mark arguments should equal the ones used with `generate_linking_table.r` previously. In the event that a previous run terminated because of an error or manual interruption, the user may want to download a smaller (or different) set of data. The arguments are repeated here for this very reason, so that it is always ensured that only data matching arguments from the current run is downloaded.
+In a TF Analyzer run, the genome, chromosome, biosource and epigenetic mark arguments should equal the ones previously used with `generate_linking_table.r` . In the event that a previous run was terminated because of an error or manual interruption, the user may want to download a smaller (or different) set of data. The arguments are repeated here, so that it is always ensured that only data matching arguments from the current run is downloaded.
 
 ATAC/DNAse-seq files are often significantly larger than their ChIP-seq counterparts, so they are downloaded in chunks by default. The default chunk size results in files that range from 1 to 50 megabytes. These chunks are later merged into a single file by `convert_files.sh`.
 
@@ -101,10 +105,12 @@ The initial queue is based on the CSV entries. Files that already exist inside t
 
 **Checking for local files**
 
-After the queue has been created (and is not empty), the optional `--check_local_files` argument comes into play. This is useful if the user already has access to a local (or remote) directory containing Deepblue files that may be part of the queue. Is this the case, then those files are copied to the output directory and removed from the download queue, saving time.
+After the queue has been created (and is not empty), the optional `--check_local_files` argument comes into play. This is useful if the user already has access to a local (or remote) directory containing Deepblue files that may be part of the queue. Fis this is the case, those files are copied to the output directory and removed from the download queue, saving time.
 
-Using the same directory for both the `--output` and `--check_local_files` arguments is pointless, since the checking takes place after the creation of the queue and before the actual download. `--check_local_files` is meant to be used with an external directory.
+Using the same directory for both the `--output` and `--check_local_files` arguments is pointless, since checking the files takes place after creation of the queue and before the actual download. `--check_local_files` is meant to be used with an external directory.
 
 **Download**
 
 ![**Fig. 3**: Workflow of the download process.](https://user-images.githubusercontent.com/26332337/114321423-04177300-9b1b-11eb-80dd-b2ad480d7cb5.png)
+
+**Fig. 3**: Workflow of the download process
